@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Builder | Home</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/base.css" />
+    <link rel="stylesheet" href="/css/home.css" />
+</head>
+
+<body class="home-page">
+    <div class="background-shape bg-one"></div>
+    <div class="background-shape bg-two"></div>
+
+    <header class="navbar">
+        <a class="brand" href="/">Portfolio Builder</a>
+        <nav>
+            <a class="nav-link nav-active" href="/">Home</a>
+            <a class="nav-link" href="/discover">Discover</a>
+            <a class="nav-link" href="/dashboard" data-auth-only="true">Dashboard</a>
+            <a class="nav-link" href="/login" data-guest-only="true">Login</a>
+            <a class="btn-link" href="/register" data-guest-only="true">Register</a>
+            <button id="logout-btn" class="btn-link danger" type="button" data-auth-only="true">Logout</button>
+        </nav>
+    </header>
+
+    <main class="layout home-layout">
+        <section class="hero card intro-anim">
+            <div class="hero-main">
+                <p class="badge">Portfolio Builder for Freelancers and Creators</p>
+                <h1>Win Better Clients With A Portfolio That Sells Your Value Clearly</h1>
+                <p>
+                    Build a high-converting profile with your headline, services, skills,
+                    proof of work, and testimonial all in one place. No complex setup,
+                    just a clean portfolio clients can trust quickly.
+                </p>
+                <div class="hero-tags">
+                    <span>Live Portfolio Link</span>
+                    <span>Skill-Based Discovery</span>
+                    <span>Simple Dashboard Editing</span>
+                </div>
+                <div class="hero-actions">
+                    <a class="btn" href="/register">Build My Portfolio</a>
+                    <a class="btn secondary" href="/discover">Browse Professionals</a>
+                </div>
+            </div>
+            <aside class="hero-panel hero-showcase tilt-item">
+                <p class="panel-kicker">Portfolio preview</p>
+                <div class="showcase-window">
+                    <div class="pulse-orb"></div>
+                    <h3>Your Future Client View</h3>
+                    <p class="small-line">Headline, service, skills, and proof arranged in one clear snapshot.</p>
+                    <div class="showcase-tags">
+                        <span>Headline</span>
+                        <span>Skills</span>
+                        <span>Work Sample</span>
+                        <span>Testimonial</span>
+                    </div>
+                </div>
+                <p class="small-line">No fake metrics. Just a clean portfolio experience with smooth interactions.</p>
+            </aside>
+        </section>
+
+        <section class="card trust-strip intro-anim delay-1">
+            <p>Trusted by designers, developers, writers, strategists, video editors, and growth freelancers.</p>
+            <div class="trust-tags">
+                <span>Brand Design</span>
+                <span>Web Development</span>
+                <span>Content Strategy</span>
+                <span>Video Production</span>
+                <span>Performance Marketing</span>
+            </div>
+        </section>
+
+        <section class="card features intro-anim">
+            <div class="section-head">
+                <p class="badge">Core features</p>
+                <h2>Everything You Need To Create A Client-Ready Presence</h2>
+            </div>
+            <div class="feature-grid">
+                <article class="feature-item">
+                    <h3>Clear Positioning</h3>
+                    <p>Show your role, niche, and offer in one strong headline.</p>
+                </article>
+                <article class="feature-item">
+                    <h3>Service + Skills View</h3>
+                    <p>Help clients scan your expertise and decide faster.</p>
+                </article>
+                <article class="feature-item">
+                    <h3>Proof Of Work</h3>
+                    <p>Add a project sample link that demonstrates real results.</p>
+                </article>
+                <article class="feature-item">
+                    <h3>Trust Layer</h3>
+                    <p>Include testimonials to increase confidence and conversions.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="card process intro-anim">
+            <div class="section-head">
+                <p class="badge">How it works</p>
+                <h2>From Signup To Client Discovery In 4 Steps</h2>
+            </div>
+            <div class="process-grid">
+                <article class="process-step">
+                    <span>01</span>
+                    <h3>Create account</h3>
+                    <p>Register in seconds and unlock your dashboard.</p>
+                </article>
+                <article class="process-step">
+                    <span>02</span>
+                    <h3>Complete profile</h3>
+                    <p>Add headline, service type, skills, and portfolio sample.</p>
+                </article>
+                <article class="process-step">
+                    <span>03</span>
+                    <h3>Publish instantly</h3>
+                    <p>Your profile becomes visible in Discover automatically.</p>
+                </article>
+                <article class="process-step">
+                    <span>04</span>
+                    <h3>Update anytime</h3>
+                    <p>Improve your profile as your services and projects evolve.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="card audience intro-anim">
+            <div class="section-head">
+                <p class="badge">Built for both sides</p>
+                <h2>Useful For Freelancers And Hiring Teams</h2>
+            </div>
+            <div class="grid-two">
+                <article>
+                    <h3>For Professionals</h3>
+                    <ul>
+                        <li>Present your value without building a full website</li>
+                        <li>Keep your offer updated from one dashboard</li>
+                        <li>Share one profile link across platforms</li>
+                    </ul>
+                </article>
+                <article>
+                    <h3>For Clients</h3>
+                    <ul>
+                        <li>Filter by industry, service, and exact skills</li>
+                        <li>Compare multiple creators quickly</li>
+                        <li>Review proof and testimonials before contacting</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="card features intro-anim">
+            <div class="section-head">
+                <p class="badge">Use cases</p>
+                <h2>How Different Professionals Use Portfolio Builder</h2>
+            </div>
+            <div class="feature-grid">
+                <article class="feature-item">
+                    <h3>Design Freelancers</h3>
+                    <p>Show branding, UI, and visual projects with one clean profile link.</p>
+                </article>
+                <article class="feature-item">
+                    <h3>Developers</h3>
+                    <p>Present service focus, stack skills, and live work samples in one place.</p>
+                </article>
+                <article class="feature-item">
+                    <h3>Writers & Strategists</h3>
+                    <p>Highlight niche expertise, service packages, and client outcomes clearly.</p>
+                </article>
+                <article class="feature-item">
+                    <h3>Video & Marketing Creators</h3>
+                    <p>Share portfolio proof and testimonials that help clients trust quickly.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="card audience intro-anim">
+            <div class="section-head">
+                <p class="badge">Why this works</p>
+                <h2>Built To Improve Client Decision Speed</h2>
+            </div>
+            <div class="grid-two">
+                <article>
+                    <h3>For Faster Shortlisting</h3>
+                    <ul>
+                        <li>Clear profile structure reduces back-and-forth questions</li>
+                        <li>Skills and services are easy to scan and compare</li>
+                        <li>Work sample links provide instant proof of quality</li>
+                    </ul>
+                </article>
+                <article>
+                    <h3>For Better Conversion</h3>
+                    <ul>
+                        <li>Strong positioning helps attract better-fit clients</li>
+                        <li>Testimonials add credibility before the first message</li>
+                        <li>Consistent profile updates keep your offer competitive</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="card faq intro-anim">
+            <div class="section-head">
+                <p class="badge">FAQ</p>
+                <h2>Questions People Ask Before Joining</h2>
+            </div>
+            <div class="faq-list">
+                <article>
+                    <h3>Can I edit my profile after publishing?</h3>
+                    <p>Yes. You can log in anytime from the dashboard and update every section instantly.</p>
+                </article>
+                <article>
+                    <h3>Do I need coding knowledge to use this?</h3>
+                    <p>No. The platform is form-based, so you just fill details and save your portfolio.</p>
+                </article>
+                <article>
+                    <h3>How do clients find me?</h3>
+                    <p>Clients discover profiles using filters like industry, service type, and skill keywords.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="card cta intro-anim">
+            <h2>Start Building A Portfolio That Works While You Sleep</h2>
+            <p>
+                Join now, publish your expertise, and make it easy for the right
+                clients to choose you.
+            </p>
+            <div class="hero-actions">
+                <a class="btn" href="/register">Create My Portfolio</a>
+                <a class="btn secondary" href="/dashboard">Go To Dashboard</a>
+            </div>
+        </section>
+    </main>
+    <script src="/js/storage.js"></script>
+    <script src="/js/navbar.js"></script>
+    <script src="/js/interactions.js"></script>
+</body>
+
+</html>

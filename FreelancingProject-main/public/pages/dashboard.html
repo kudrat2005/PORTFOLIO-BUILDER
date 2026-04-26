@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Builder | Dashboard</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/base.css" />
+    <link rel="stylesheet" href="/css/dashboard.css" />
+  </head>
+  <body class="dashboard-page">
+    <div class="background-shape bg-one"></div>
+    <div class="background-shape bg-two"></div>
+
+    <header class="navbar">
+      <a class="brand" href="/">Portfolio Builder</a>
+      <nav>
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/discover">Discover</a>
+        <a class="nav-link nav-active" href="/dashboard" data-auth-only="true">Dashboard</a>
+        <a class="nav-link" href="/login" data-guest-only="true">Login</a>
+        <a class="btn-link" href="/register" data-guest-only="true">Register</a>
+        <button id="logout-btn" class="btn-link danger" type="button" data-auth-only="true">Logout</button>
+      </nav>
+    </header>
+
+    <main class="layout dashboard-layout">
+      <section class="card dashboard-hero intro-anim">
+        <div class="hero-copy">
+          <p class="hero-kicker">Portfolio Studio</p>
+          <h1>Design a profile clients can trust in under five minutes.</h1>
+          <p id="welcome-text" class="subtext"></p>
+        </div>
+        <div class="hero-pills">
+          <span>Fast edits</span>
+          <span>Public discovery</span>
+          <span>Skill-first profile</span>
+        </div>
+      </section>
+
+      <section class="dashboard-workspace intro-anim delay-1">
+        <article class="card editor-panel">
+          <h2>Create or Update Portfolio</h2>
+          <p class="subtext form-help">Fill each section below and save your profile. You can edit anytime.</p>
+
+          <form id="portfolio-form" class="form-grid">
+            <div class="field">
+              <label for="full-name">Full Name</label>
+              <input id="full-name" type="text" required />
+            </div>
+
+            <div class="field">
+              <label for="headline">Professional Headline</label>
+              <input id="headline" type="text" required />
+            </div>
+
+            <div class="field">
+              <label for="industry">Industry</label>
+              <input id="industry" type="text" required />
+            </div>
+
+            <div class="field">
+              <label for="service-type">Service Type</label>
+              <input id="service-type" type="text" required />
+            </div>
+
+            <div class="field">
+              <label for="skills">Skills (comma separated)</label>
+              <input id="skills" type="text" required />
+            </div>
+
+            <div class="field">
+              <label for="sample-link">Work Sample Link</label>
+              <input id="sample-link" type="url" required />
+            </div>
+
+            <div class="field field-wide">
+              <label for="testimonial">Client Testimonial</label>
+              <textarea id="testimonial" rows="4"></textarea>
+            </div>
+
+            <div class="form-actions field-wide">
+              <button class="btn" type="submit">Save Portfolio</button>
+            </div>
+          </form>
+        </article>
+
+        <aside class="card side-panel">
+          <section class="panel-block">
+            <h3>Publishing Checklist</h3>
+            <ul class="checklist">
+              <li>Add a clear headline with your specialization.</li>
+              <li>List 4 to 8 skills that clients actually search.</li>
+              <li>Include one strong work sample link.</li>
+              <li>Attach a testimonial to increase trust.</li>
+            </ul>
+          </section>
+
+          <section class="panel-block danger-zone">
+            <h3>Danger Zone</h3>
+            <p class="subtext">These actions are permanent and cannot be undone.</p>
+            <div class="danger-actions">
+              <button id="delete-profile-btn" class="btn-link danger" type="button">Delete My Profile</button>
+              <button id="delete-account-btn" class="btn-link danger" type="button">Delete My Account</button>
+            </div>
+          </section>
+        </aside>
+      </section>
+    </main>
+
+    <script src="/js/storage.js"></script>
+    <script src="/js/navbar.js"></script>
+    <script src="/js/interactions.js"></script>
+    <script src="/js/dashboard.js"></script>
+  </body>
+</html>
